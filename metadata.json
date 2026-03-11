@@ -1,0 +1,7 @@
+{
+  "name": "Ophthalmic AI: Macular Edema Detection",
+  "description": "AI-powered diagnostic system for detecting Macular Edema and classifying severity using CNN and explainable AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
